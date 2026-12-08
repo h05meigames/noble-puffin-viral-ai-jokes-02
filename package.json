@@ -1,0 +1,10 @@
+{
+  "name": "noble-puffin-viral-ai-jokes-02",
+  "version": "1.0.0",
+  "description": "One original viral one-line joke about AI for the make.fun bounty u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
